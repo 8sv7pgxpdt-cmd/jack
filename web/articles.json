@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-12-08T19:56:34.093781+00:00",
-  "total": 129,
+  "updated_at": "2026-12-09T04:27:03.825264+00:00",
+  "total": 131,
   "categories": {
-    "教程": 20,
-    "资讯": 63,
-    "精华": 46
+    "教程": 22,
+    "资讯": 64,
+    "精华": 45
   },
   "sources": {
-    "哔哩哔哩": 65,
+    "InfoQ中文": 1,
+    "哔哩哔哩": 66,
     "GitHub": 18,
     "爱范儿": 2,
     "Hacker News": 36,
@@ -16,6 +17,20 @@
   },
   "articles": [
     {
+      "id": "dafa0b9c688d",
+      "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+      "url": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "source": "InfoQ中文",
+      "source_icon": "📰",
+      "author": "亚马逊云科技",
+      "published_at": "2026-12-09T04:26:43.308664+00:00",
+      "fetched_at": "2026-12-09T04:26:43.308671+00:00",
+      "tags": [],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
       "id": "7310b48a0099",
       "title": "老鹰讲AI之vibecoding自然语言开发课",
       "url": "https://www.bilibili.com/video/av347381660",
@@ -23,8 +38,8 @@
       "source": "哔哩哔哩",
       "source_icon": "📺",
       "author": "老鹰的AI思考",
-      "published_at": "2026-12-08T19:53:56.760051+00:00",
-      "fetched_at": "2026-12-08T19:53:56.760091+00:00",
+      "published_at": "2026-12-09T04:26:25.650869+00:00",
+      "fetched_at": "2026-12-09T04:26:25.650890+00:00",
       "tags": [
         "自然语言编程"
       ],
@@ -39,13 +54,29 @@
       "source": "哔哩哔哩",
       "source_icon": "📺",
       "author": "智慧生命--刘宇航",
-      "published_at": "2026-12-08T19:53:54.781660+00:00",
-      "fetched_at": "2026-12-08T19:53:54.781706+00:00",
+      "published_at": "2026-12-09T04:26:24.025523+00:00",
+      "fetched_at": "2026-12-09T04:26:24.025555+00:00",
       "tags": [
         "自然语言编程"
       ],
       "is_featured": false,
       "category": "资讯"
+    },
+    {
+      "id": "c6e6a35675ef",
+      "title": "Codex+Claude Code 企业级实战营",
+      "url": "https://www.bilibili.com/video/av821183208",
+      "summary": "",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "众创AI",
+      "published_at": "2026-12-09T04:26:11.176923+00:00",
+      "fetched_at": "2026-12-09T04:26:11.176952+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "is_featured": false,
+      "category": "教程"
     },
     {
       "id": "dbafdeda1c3b",
@@ -55,8 +86,8 @@
       "source": "哔哩哔哩",
       "source_icon": "📺",
       "author": "项目禅",
-      "published_at": "2026-12-08T19:53:35.245214+00:00",
-      "fetched_at": "2026-12-08T19:53:35.245253+00:00",
+      "published_at": "2026-12-09T04:26:03.046965+00:00",
+      "fetched_at": "2026-12-09T04:26:03.046992+00:00",
       "tags": [
         "Cursor编辑器"
       ],
@@ -71,8 +102,8 @@
       "source": "哔哩哔哩",
       "source_icon": "📺",
       "author": "程序员鱼皮",
-      "published_at": "2026-12-08T19:53:28.710598+00:00",
-      "fetched_at": "2026-12-08T19:53:28.710642+00:00",
+      "published_at": "2026-12-09T04:25:56.513674+00:00",
+      "fetched_at": "2026-12-09T04:25:56.513702+00:00",
       "tags": [
         "AI编程"
       ],
@@ -87,8 +118,8 @@
       "source": "哔哩哔哩",
       "source_icon": "📺",
       "author": "西瓜讲大模型",
-      "published_at": "2026-12-08T19:53:25.562966+00:00",
-      "fetched_at": "2026-12-08T19:53:25.563011+00:00",
+      "published_at": "2026-12-09T04:25:53.201255+00:00",
+      "fetched_at": "2026-12-09T04:25:53.201281+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -96,15 +127,15 @@
       "category": "教程"
     },
     {
-      "id": "009f720dc73a",
-      "title": "Bendan04/VibeCodingHackathon",
-      "url": "https://github.com/Bendan04/VibeCodingHackathon",
-      "summary": "For the second BCU hackathon of the year, the theme being vibe coding and the challange being smart care home monitioring.",
+      "id": "f53c2994f489",
+      "title": "AtsuyaK-sys/VibeCodingDictionary",
+      "url": "https://github.com/AtsuyaK-sys/VibeCodingDictionary",
+      "summary": "ダウンロードして確認してください。これはDatadreamrsが主な利用者になるであろうAI初心者に何があるのかを視覚的、言語的に理解してもらうためのものです。",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "Bendan04",
-      "published_at": "2026-12-08T19:51:14Z",
-      "fetched_at": "2026-12-08T19:56:24.778363+00:00",
+      "author": "AtsuyaK-sys",
+      "published_at": "2026-12-09T04:23:04Z",
+      "fetched_at": "2026-12-09T04:26:56.953192+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -112,96 +143,200 @@
       "category": "资讯"
     },
     {
-      "id": "682bffb428ae",
-      "title": "techysy/CreditDaddy",
-      "url": "https://github.com/techysy/CreditDaddy",
-      "summary": "AI 编程工具 & 模型平台多账号本地管理 + 每日积分自动领取：Qoder / WorkBuddy / ZCode / mirasim / 妙手 / Trae / MiniMax / ModelScope / 豆包 / 讯飞 Loomy 十条产品线 · 网页会话免费额度捕获 · Windows / fnOS / macOS / Linux + CLI",
+      "id": "b3f423e671a8",
+      "title": "ccolombo/vibe_StarTreak",
+      "url": "https://github.com/ccolombo/vibe_StarTreak",
+      "summary": "google ai vibe coding a retro start strek style casual game",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "techysy",
-      "published_at": "2026-12-08T17:14:37Z",
-      "fetched_at": "2026-12-08T19:56:27.409303+00:00",
+      "author": "ccolombo",
+      "published_at": "2026-12-09T04:21:05Z",
+      "fetched_at": "2026-12-09T04:26:56.953208+00:00",
       "tags": [
-        "10router",
-        "account-manager",
-        "ai-coding",
-        "codebuddy",
-        "daily-checkin",
-        "AI编程工具"
+        "vibe coding"
       ],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "d10f16b5fe85",
-      "title": "loki2046-mao/kandong-zaidongshou",
-      "url": "https://github.com/loki2046-mao/kandong-zaidongshou",
-      "summary": "写给不懂代码、正在用 AI 做产品的人：73 个真实卡点，每课先给三分钟答案。",
+      "id": "d01f77ffc372",
+      "title": "KanNinChun/yt_video_converter",
+      "url": "https://github.com/KanNinChun/yt_video_converter",
+      "summary": "使用Gemini Vibe Coding 的網站",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "loki2046-mao",
-      "published_at": "2026-12-08T17:11:55Z",
-      "fetched_at": "2026-12-08T19:56:32.093116+00:00",
+      "author": "KanNinChun",
+      "published_at": "2026-12-09T04:20:27Z",
+      "fetched_at": "2026-12-09T04:26:56.953217+00:00",
       "tags": [
+        "vibe coding"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "62b948565adc",
+      "title": "zxzvsdcj/spec-first-superpowers",
+      "url": "https://github.com/zxzvsdcj/spec-first-superpowers",
+      "summary": "AI 编程三剑客（Spec-Kit、OpenSpec、Superpowers）的主要作用是让 AI 严格遵循“先写规范（SDD）再写代码”的工程化流程，通过规范约束 + 方法论执行，确保 AI 自主编程时减少幻觉、保持一致性、实现高质量、可追溯的代码输出。",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "zxzvsdcj",
+      "published_at": "2026-12-09T04:16:19Z",
+      "fetched_at": "2026-12-09T04:27:01.824741+00:00",
+      "tags": [
+        "ai",
+        "coding",
+        "skills",
         "AI写代码"
       ],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "07dc4d0d3724",
-      "title": "GitHub届又传来喜讯！涨了11.9k stars。这可能是目前最省心的多 AI 工作台，Ekko Studio 把十几种写代码的 AI 收进一个界面",
-      "url": "https://www.bilibili.com/video/av117751007938262",
-      "summary": "Ekko Studio — 工作台\n\nhttps://pan.quark.cn/s/e90ad5931bd8",
+      "id": "48f1131fb1e8",
+      "title": "Gaoxiansheng/zentao-bug-workflow",
+      "url": "https://github.com/Gaoxiansheng/zentao-bug-workflow",
+      "summary": "给 AI 一个禅道 Bug 号，它自己拉单、看图和备注、对照需求、分析根因、建分支、写代码、提 MR、回写禅道并清理现场。自包含的 AI 编程助手 Skill，配置走环境变量。",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "Gaoxiansheng",
+      "published_at": "2026-12-09T03:32:45Z",
+      "fetched_at": "2026-12-09T04:27:01.824727+00:00",
+      "tags": [
+        "ai-agent",
+        "automation",
+        "bug-tracking",
+        "bug-workflow",
+        "codex-skill",
+        "AI写代码"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "c0752911f1bc",
+      "title": "Sauomore/dsh-ariadne",
+      "url": "https://github.com/Sauomore/dsh-ariadne",
+      "summary": "把 vibe coding 出来的黑箱拆成可交互的结构图：总览 / 交互层 / 代码逻辑 / 流程 / 数据流。静态 AST + AI 解读，对话里的 agent 能直接改图。DeepSeek Harness 插件。",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "Sauomore",
+      "published_at": "2026-12-09T03:16:18Z",
+      "fetched_at": "2026-12-09T04:26:56.953229+00:00",
+      "tags": [
+        "ai-agent",
+        "architecture-diagram",
+        "ast",
+        "code-visualization",
+        "deepseek-harness",
+        "vibe coding"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "5835d5b4c378",
+      "title": "tangyuewei/tyw-kit",
+      "url": "https://github.com/tangyuewei/tyw-kit",
+      "summary": "TywKit — 给开发者用的离线工具站：AI 编程、前端、后端、运维、数据编解码、文本处理、生成器与开发参考，全部在浏览器本地计算。",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "tangyuewei",
+      "published_at": "2026-12-09T03:06:21Z",
+      "fetched_at": "2026-12-09T04:26:59.323809+00:00",
+      "tags": [
+        "AI编程工具"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "4cfcd50e5864",
+      "title": "Anthropic 的两位工程师花了 24 分钟，回顾了 Claude Code 的一些功能，你可能连它们的存在都不知道",
+      "url": "https://www.bilibili.com/video/av117754061456379",
+      "summary": "x",
       "source": "哔哩哔哩",
       "source_icon": "📺",
-      "author": "青临同学",
-      "published_at": "2026-12-08T13:54:56+00:00",
-      "fetched_at": "2026-12-08T19:53:32.294375+00:00",
+      "author": "景和日皓",
+      "published_at": "2026-12-09T02:51:47+00:00",
+      "fetched_at": "2026-12-09T04:26:11.885246+00:00",
       "tags": [
-        "AI写代码"
+        "Claude Code"
       ],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "3ff7c136f9ec",
-      "title": "dafage10086/gemini-web-commander",
-      "url": "https://github.com/dafage10086/gemini-web-commander",
-      "summary": "🚀 白嫖把 Gemini 网页版变成 AI 编程神器！直接读写你电脑里的代码、跑命令，还能一次派多个 AI 小弟同时干活不打架，写坏一键撤回（省下 Cursor/API 钱）",
+      "id": "b18e935aad53",
+      "title": "ethan-sun-dev/cube-lab",
+      "url": "https://github.com/ethan-sun-dev/cube-lab",
+      "summary": "魔方主题、全部由 AI 写代码做出来的视频和游戏系列。仅供学习研究，禁止商用。A Rubik's Cube series of films and games made entirely by AI-written code. Non-commercial.",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "dafage10086",
-      "published_at": "2026-12-08T12:40:47Z",
-      "fetched_at": "2026-12-08T19:56:32.093182+00:00",
+      "author": "ethan-sun-dev",
+      "published_at": "2026-12-09T02:35:35Z",
+      "fetched_at": "2026-12-09T04:27:01.824638+00:00",
       "tags": [
         "ai-coding",
-        "gemini",
-        "llm-agents",
-        "mcp",
-        "multi-agent",
+        "code-to-video",
+        "generative-video",
+        "hyperframes",
+        "rubiks-cube",
         "AI写代码"
+      ],
+      "is_featured": false,
+      "category": "教程"
+    },
+    {
+      "id": "8ffcb2b80320",
+      "title": "JackyST0/awesome-agent-skills",
+      "url": "https://github.com/JackyST0/awesome-agent-skills",
+      "summary": "🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "JackyST0",
+      "published_at": "2026-12-09T01:38:41Z",
+      "fetched_at": "2026-12-09T04:26:59.323884+00:00",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "AI编程工具"
       ],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "c64ed00d55f9",
-      "title": "meilule/Jolu",
-      "url": "https://github.com/meilule/Jolu",
-      "summary": "Windows 桌面 AI 编程工具管理器：灵动岛常驻看额度，统一管理 Claude Code、Codex、Gemini 等供应商、用量统计、会话线程、自动化、Skills 与一键签到，数据全部留在本机。A local-first desktop manager for AI coding tools.",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "meilule",
-      "published_at": "2026-12-08T11:49:02Z",
-      "fetched_at": "2026-12-08T19:56:27.409314+00:00",
+      "id": "e73918ac0b94",
+      "title": "Nano Banana 3能分层编辑，Meta发布Muse Ember 1.1｜2026-12-09 AI日报",
+      "url": "https://www.bilibili.com/video/av117753373525762",
+      "summary": "Nano Banana 3 支持逐个选中和编辑图中物体，Meta 发布 Muse Ember 1.1。本期也聊 Claude 辅助寻找矮行星候选、ChatGPT Dot 的独立邮箱、OpenRouter 年度用量、Niantic Vega 空间定位和 Roblox Build 在美国扩大开放。\n\n00:00 开场\n00:23 Nano Banana 3逐层编辑\n00:56 Meta发布Muse E",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "Ba1ya白鸦",
+      "published_at": "2026-12-08T23:52:57+00:00",
+      "fetched_at": "2026-12-09T04:26:06.776744+00:00",
       "tags": [
-        "ai-tools",
-        "automation",
-        "claude-code",
-        "codex",
-        "desktop-app",
-        "AI编程工具"
+        "Windsurf AI"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "373b35b24227",
+      "title": "不用写代码，做自己的 AI 应用",
+      "url": "https://www.bilibili.com/video/av117750487850514",
+      "summary": "模型会聊天了，下一步是让它替你干活。Dify 是免费开源的 AI 应用搭建平台，不用写代码，在画布上把模型、文件、流程连起来，就能做成聊天助手、工作流、知识库问答，发布成网页给别人用；接上前几期装好的本地模型也能跑。官网：https://dify.ai/",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "摸石头过河试一下",
+      "published_at": "2026-12-08T11:38:59+00:00",
+      "fetched_at": "2026-12-09T04:25:59.505578+00:00",
+      "tags": [
+        "AI写代码"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -215,12 +350,28 @@
       "source_icon": "📺",
       "author": "林粒粒呀",
       "published_at": "2026-12-08T10:15:00+00:00",
-      "fetched_at": "2026-12-08T19:53:28.939694+00:00",
+      "fetched_at": "2026-12-09T04:25:56.018638+00:00",
       "tags": [
         "AI编程"
       ],
       "is_featured": false,
       "category": "资讯"
+    },
+    {
+      "id": "44cd71f7da3a",
+      "title": "【WorkBuddy】全新官方版教程！只看这一期就够了！半小时上手生图生视频 | 代码开发 |分析数据 | 设计创意，最适合萌新入门AI+WorkBuddy",
+      "url": "https://www.bilibili.com/video/av117749984527262",
+      "summary": "这期视频会把WorkBuddy的所有核心功能一次性给你讲透，通俗易懂，从入门到实战！手把手教你快速打造自己的专属智能体！\n如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托(っ´Ι`)っ这对我真的很重要！！！",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "WorkBuddy的课堂",
+      "published_at": "2026-12-08T09:38:40+00:00",
+      "fetched_at": "2026-12-09T04:26:00.963053+00:00",
+      "tags": [
+        "AI写代码"
+      ],
+      "is_featured": false,
+      "category": "教程"
     },
     {
       "id": "ea3096d45edb",
@@ -231,7 +382,7 @@
       "source_icon": "📺",
       "author": "ACS_MC_College",
       "published_at": "2026-12-08T08:57:58+00:00",
-      "fetched_at": "2026-12-08T19:53:52.386278+00:00",
+      "fetched_at": "2026-12-09T04:26:21.933322+00:00",
       "tags": [
         "AI辅助编程"
       ],
@@ -239,43 +390,22 @@
       "category": "资讯"
     },
     {
-      "id": "569c70086e3f",
-      "title": "taskade/awesome-vibe-coding",
-      "url": "https://github.com/taskade/awesome-vibe-coding",
-      "summary": "A curated list of vibe-coding tools and resources: build software with AI from plain-language prompts. Maintained by Taskade.",
+      "id": "77a33761a4ed",
+      "title": "MagicLizi/x-ai-prompts",
+      "url": "https://github.com/MagicLizi/x-ai-prompts",
+      "summary": "精选 X (Twitter) 实战 AI 提示词库：写代码、做视觉（UI/图像/视频）、做游戏，全中文直用，每日自动追踪更新",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "taskade",
-      "published_at": "2026-12-08T07:18:48Z",
-      "fetched_at": "2026-12-08T19:56:24.778290+00:00",
+      "author": "MagicLizi",
+      "published_at": "2026-12-08T02:35:25Z",
+      "fetched_at": "2026-12-09T04:27:01.824688+00:00",
       "tags": [
-        "agentic-ai",
-        "ai-agents",
-        "ai-app-builder",
-        "ai-coding",
-        "ai-tools",
-        "vibe coding"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "6e1d0c844352",
-      "title": "liuda30201/AI-Coding",
-      "url": "https://github.com/liuda30201/AI-Coding",
-      "summary": "AI 编程福利导航：汇总 Claude Code、Codex、Cursor 中转站与公益站，整理免费额度、注册福利、签到活动和评测记录，提供可视化看板与 Python 数据采集工具。",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "liuda30201",
-      "published_at": "2026-12-08T05:59:56Z",
-      "fetched_at": "2026-12-08T19:56:27.409272+00:00",
-      "tags": [
-        "ai-coding",
-        "api-relay",
-        "claude-code",
-        "codex",
-        "cursor",
-        "AI编程工具"
+        "ai-prompts",
+        "chinese",
+        "coding-agents",
+        "game-dev",
+        "prompt-engineering",
+        "AI写代码"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -289,10 +419,26 @@
       "source_icon": "📰",
       "author": "樊 尔",
       "published_at": "2026-12-08T02:34:14+00:00",
-      "fetched_at": "2026-12-08T19:56:19.365067+00:00",
+      "fetched_at": "2026-12-09T04:26:52.460660+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
+    },
+    {
+      "id": "015080247c4b",
+      "title": "abluns/ai-backpack",
+      "url": "https://github.com/abluns/ai-backpack",
+      "summary": "把本机 AI 编程工具（IDE / CLI）的配置、技能与记忆打包成快照，先上传到你自己的 WebDAV 网盘，再保留一份本地副本；换机或重装时可一键恢复。基于Go 1.27 + MyGo native UI技术栈，纯 Go 自绘，不依赖 WebView 与前端构建链，二进制单文件exe",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "abluns",
+      "published_at": "2026-12-08T02:31:18Z",
+      "fetched_at": "2026-12-09T04:26:59.323827+00:00",
+      "tags": [
+        "AI编程工具"
+      ],
+      "is_featured": false,
+      "category": "教程"
     },
     {
       "id": "1fe45df714c7",
@@ -303,8 +449,56 @@
       "source_icon": "📰",
       "author": "山宗",
       "published_at": "2026-12-08T01:07:06+00:00",
-      "fetched_at": "2026-12-08T19:56:19.365125+00:00",
+      "fetched_at": "2026-12-09T04:26:52.460751+00:00",
       "tags": [],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "9fff81ae9ffb",
+      "title": "Copilot Fusion登顶编程第一省67%！Cohere开源语音超闭源，亿元AI关停，代理6分钟破登录",
+      "url": "https://www.bilibili.com/video/av117747350504382",
+      "summary": "【dotAI情报站 第60期｜12/08 隔夜硬核早报】逐条核对一手官方博客与安全报告，两分半看清昨夜 AI 圈四大反转：1）GitHub 正式全量上线 Copilot Fusion，Coding Agent Index 60 分登顶第 1、单任务 $4.13 省 67%，Terminal-Bench 4.1 达 71.2%，12/31 前付费计划模型费 7 折；2）Cohere 按 Apache",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "dotAI情报站",
+      "published_at": "2026-12-07T22:23:42+00:00",
+      "fetched_at": "2026-12-09T04:26:14.161769+00:00",
+      "tags": [
+        "Copilot编程"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "360f94c07a82",
+      "title": "Claude Code 入门：接手陌生前端项目，怎么读代码、修 Bug？",
+      "url": "https://www.bilibili.com/video/av117746259991290",
+      "summary": "转自 https://www.youtube.com/watch?v=OQK4W1HqEGY",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "无所不能的天才程序员",
+      "published_at": "2026-12-07T17:49:17+00:00",
+      "fetched_at": "2026-12-09T04:26:11.644601+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "is_featured": false,
+      "category": "教程"
+    },
+    {
+      "id": "aeb23d64c2bb",
+      "title": "Claude Code内部绝密工作流曝光!",
+      "url": "https://www.bilibili.com/video/av117746125769491",
+      "summary": "介绍Claude Code的内部工作流相关内容",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "bili_92801840086",
+      "published_at": "2026-12-07T17:09:21+00:00",
+      "fetched_at": "2026-12-09T04:26:11.409484+00:00",
+      "tags": [
+        "Claude Code"
+      ],
       "is_featured": false,
       "category": "资讯"
     },
@@ -317,111 +511,12 @@
       "source_icon": "🔶",
       "author": "nathanfig",
       "published_at": "2026-12-07T17:00:54Z",
-      "fetched_at": "2026-12-08T19:53:58.057230+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269908+00:00",
       "tags": [
         "vibe coding"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "81faddb8095a",
-      "title": "Blank2007/cuktech-ultra-tray",
-      "url": "https://github.com/Blank2007/cuktech-ultra-tray",
-      "summary": "一个小到常驻托盘的 Windows 工具：蓝牙直连酷态科 10 号 Ultra 充电器，任务栏上直接显示四口总功率，点开看四路电压/电流/功率和充电模式，还能直接断电。单文件 NativeAOT，10 MB，目标机不用装运行时。全部代码由 AI 编写。",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "Blank2007",
-      "published_at": "2026-12-07T14:38:05Z",
-      "fetched_at": "2026-12-08T19:56:32.093149+00:00",
-      "tags": [
-        "ai-generated",
-        "ble",
-        "bluetooth",
-        "charger",
-        "cuktech",
-        "AI写代码"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "cf8ac4db1f18",
-      "title": "Trigger.dev: Agent observability",
-      "url": "https://www.producthunt.com/products/trigger-dev",
-      "summary": "\n            See why your AI agent runs fail, then fix and replay them\n          \n          \n            Discussion\n            |\n            Link\n          ",
-      "source": "Product Hunt",
-      "source_icon": "📰",
-      "author": "Jack Bridger",
-      "published_at": "2026-12-07T12:39:20-08:00",
-      "fetched_at": "2026-12-08T19:56:23.339389+00:00",
-      "tags": [],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "f9a838e3bd89",
-      "title": "科技改变生活了这下，也是终于用上“nord stage”了！（虽然是vibe coding版的音色播放器）",
-      "url": "https://www.bilibili.com/video/av117743676295704",
-      "summary": "科技改变生活了这下，也是终于用上“nord stage”了！（虽然是vibe coding版的音色播放器）",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "DBRT_Official",
-      "published_at": "2026-12-07T06:51:18+00:00",
-      "fetched_at": "2026-12-08T19:53:26.278062+00:00",
-      "tags": [
-        "vibe coding"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "af2593596056",
-      "title": "这绝对是全B站最用心的（没有之一）VibeCoding零基础入门到实战项目开发全套视频教程，AI辅助编程从入门到实战，涵盖Claude Code等内容",
-      "url": "https://www.bilibili.com/video/av117743609190823",
-      "summary": "这绝对是全B站最用心的（没有之一）VibeCoding零基础入门到实战项目开发全套视频教程，AI辅助编程从入门到实战，涵盖Claude Code、DeepSeek等内容",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "程序员码哥",
-      "published_at": "2026-12-07T06:36:31+00:00",
-      "fetched_at": "2026-12-08T19:53:29.416405+00:00",
-      "tags": [
-        "AI编程"
-      ],
-      "is_featured": false,
-      "category": "教程"
-    },
-    {
-      "id": "04fa1ef35d4a",
-      "title": "Claude Code企业级开发全流程实战：需求→设计→开发→测试→部署一次讲透",
-      "url": "https://www.bilibili.com/video/av117743491811870",
-      "summary": "",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "码士集团-小森",
-      "published_at": "2026-12-07T06:03:45+00:00",
-      "fetched_at": "2026-12-08T19:53:42.811904+00:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "is_featured": false,
-      "category": "教程"
-    },
-    {
-      "id": "a45c7b42b890",
-      "title": "JuanGuayazanC/Innovacion-Software-Apoyada-en-Nuevas-Tecnologias",
-      "url": "https://github.com/JuanGuayazanC/Innovacion-Software-Apoyada-en-Nuevas-Tecnologias",
-      "summary": "IA generativa aplicada al desarrollo de software: ingeniería de prompts, vibe coding y desarrollo guiado por especificaciones.",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "JuanGuayazanC",
-      "published_at": "2026-12-07T03:35:09Z",
-      "fetched_at": "2026-12-08T19:56:24.778379+00:00",
-      "tags": [
-        "vibe coding"
-      ],
-      "is_featured": false,
-      "category": "资讯"
     },
     {
       "id": "80858325a172",
@@ -432,23 +527,55 @@
       "source_icon": "📰",
       "author": "Garry Tan",
       "published_at": "2026-12-07T02:34:10-08:00",
-      "fetched_at": "2026-12-08T19:56:23.339342+00:00",
+      "fetched_at": "2026-12-09T04:26:55.999680+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "1cc07d65df39",
-      "title": "ng-technology-llc/orca-board",
-      "url": "https://github.com/ng-technology-llc/orca-board",
-      "summary": "一个人指挥一群 AI 编程助手干活的工具，基于 herdr-core",
+      "id": "5d82135a524c",
+      "title": "“98%的代码交给AI写，我反而更累了”",
+      "url": "https://www.bilibili.com/video/av117727385617322",
+      "summary": "“98%的代码交给AI写，我反而比以前更累了”。Django联合创始人Simon Willison在最新访谈里自述困境：AI把轻松的活都干了，留给人类的全是难题。",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "量子位Daily",
+      "published_at": "2026-12-07T00:05:00+00:00",
+      "fetched_at": "2026-12-09T04:25:57.685491+00:00",
+      "tags": [
+        "AI编程"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "a465cf9be74a",
+      "title": "warmsirius/ai-code-template",
+      "url": "https://github.com/warmsirius/ai-code-template",
+      "summary": "为AI编写代码创建的模板",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "ng-technology-llc",
-      "published_at": "2026-12-06T10:29:44Z",
-      "fetched_at": "2026-12-08T19:56:27.409253+00:00",
+      "author": "warmsirius",
+      "published_at": "2026-12-06T11:17:55Z",
+      "fetched_at": "2026-12-09T04:27:01.824671+00:00",
       "tags": [
-        "AI编程工具"
+        "AI写代码"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "9cff7c517757",
+      "title": "从代码到自然语言",
+      "url": "https://www.bilibili.com/video/av117737284181495",
+      "summary": "",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "Star_tears",
+      "published_at": "2026-12-06T03:48:14+00:00",
+      "fetched_at": "2026-12-09T04:26:24.913844+00:00",
+      "tags": [
+        "自然语言编程"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -462,7 +589,7 @@
       "source_icon": "🔶",
       "author": "doener",
       "published_at": "2026-12-05T15:38:36Z",
-      "fetched_at": "2026-12-08T19:53:58.057236+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269918+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -478,9 +605,9 @@
       "source_icon": "📺",
       "author": "一月还会远吗",
       "published_at": "2026-12-05T05:20:05+00:00",
-      "fetched_at": "2026-12-08T19:53:48.764729+00:00",
+      "fetched_at": "2026-12-09T04:26:05.014847+00:00",
       "tags": [
-        "AI编程工具"
+        "Cursor编辑器"
       ],
       "is_featured": false,
       "category": "教程"
@@ -494,29 +621,22 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-12-04T08:08:05+08:00",
-      "fetched_at": "2026-12-08T19:56:07.689784+00:00",
+      "fetched_at": "2026-12-09T04:26:41.399420+00:00",
       "tags": [],
       "is_featured": false,
       "category": "教程"
     },
     {
-      "id": "94eadd2880fb",
-      "title": "mcp-tool-shop-org/mcp-arcade-cabinets",
-      "url": "https://github.com/mcp-tool-shop-org/mcp-arcade-cabinets",
-      "summary": "The arcade: browser, npx, and MCP arcade cabinets — Ghost on the Menu (replay shooter), Vibe Typer (coding-agent typer), and COMPACT! (60 Hz context-window puzzler). Playable on desktop/mobile; cabine",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "mcp-tool-shop-org",
-      "published_at": "2026-12-03T22:32:41Z",
-      "fetched_at": "2026-12-08T19:56:24.778318+00:00",
-      "tags": [
-        "arcade",
-        "canvas",
-        "docker",
-        "galaga",
-        "game",
-        "vibe coding"
-      ],
+      "id": "fabd7516ce40",
+      "title": "ProhostAI",
+      "url": "https://www.producthunt.com/products/prohostai",
+      "summary": "\n            Chat with AI agents & people in group chats, channels + DMs\n          \n          \n            Discussion\n            |\n            Link\n          ",
+      "source": "Product Hunt",
+      "source_icon": "📰",
+      "author": "Garry Tan",
+      "published_at": "2026-12-03T12:53:56-08:00",
+      "fetched_at": "2026-12-09T04:26:55.999614+00:00",
+      "tags": [],
       "is_featured": false,
       "category": "资讯"
     },
@@ -529,12 +649,28 @@
       "source_icon": "📺",
       "author": "大模型零基础入门-",
       "published_at": "2026-12-02T07:46:34+00:00",
-      "fetched_at": "2026-12-08T19:53:26.505749+00:00",
+      "fetched_at": "2026-12-09T04:25:53.742162+00:00",
       "tags": [
         "vibe coding"
       ],
       "is_featured": false,
       "category": "教程"
+    },
+    {
+      "id": "6c69ad7c8ef5",
+      "title": "ImYoyoData/HyperV-VMManager",
+      "url": "https://github.com/ImYoyoData/HyperV-VMManager",
+      "summary": "为云电脑、AI Agent 云端运行场景打造的 Hyper-V 可视化管理工具。 支持本机与远程 Hyper-V、虚拟机创建/克隆/编辑/删除、任务队列、网页控制台与自动化 API。",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "ImYoyoData",
+      "published_at": "2026-11-29T06:44:33Z",
+      "fetched_at": "2026-12-09T04:26:59.323847+00:00",
+      "tags": [
+        "AI编程工具"
+      ],
+      "is_featured": false,
+      "category": "资讯"
     },
     {
       "id": "7462ace9b74e",
@@ -545,7 +681,23 @@
       "source_icon": "🐙",
       "author": "imup",
       "published_at": "2026-11-28T12:50:01Z",
-      "fetched_at": "2026-12-08T19:56:27.409283+00:00",
+      "fetched_at": "2026-12-09T04:26:59.323781+00:00",
+      "tags": [
+        "AI编程工具"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "ca782d86ce26",
+      "title": "timecatbit/starmeter",
+      "url": "https://github.com/timecatbit/starmeter",
+      "summary": "在菜单栏一眼看清 AI 编程工具用了多少：各工具的 Token 和 API 等值费用、订阅额度、API 余额、正在跑的会话。See how much your AI coding tools use, from the menu bar.",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "timecatbit",
+      "published_at": "2026-11-27T08:54:56Z",
+      "fetched_at": "2026-12-09T04:26:59.323865+00:00",
       "tags": [
         "AI编程工具"
       ],
@@ -561,7 +713,7 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-11-27T08:10:30+08:00",
-      "fetched_at": "2026-12-08T19:56:07.690251+00:00",
+      "fetched_at": "2026-12-09T04:26:41.400077+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
@@ -575,7 +727,7 @@
       "source_icon": "📺",
       "author": "Agent全栈开发-",
       "published_at": "2026-11-27T06:07:05+00:00",
-      "fetched_at": "2026-12-08T19:53:42.347756+00:00",
+      "fetched_at": "2026-12-09T04:26:10.226670+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -583,46 +735,20 @@
       "category": "教程"
     },
     {
-      "id": "2be9921444ca",
-      "title": "Longying-2403/StarBench",
-      "url": "https://github.com/Longying-2403/StarBench",
-      "summary": "桌面端的 AI 编程助手（agent harness）：选一个工作文件夹，用对话让 DeepSeek、OpenAI、Claude、Grok、Gemini 或本地模型读写文件、搜索代码、执行命令；OpenAI 的模型也能用 ChatGPT 账号登录。支持 MCP、Skill 和插件。",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "Longying-2403",
-      "published_at": "2026-11-26T02:28:30Z",
-      "fetched_at": "2026-12-08T19:56:32.093137+00:00",
+      "id": "8c900ce79630",
+      "title": "AI写代码谁最靠谱？13款模型同一Agent实测榜",
+      "url": "https://www.bilibili.com/video/av117682556967438",
+      "summary": "Claude、Gemini、MiniMax、GPT、GLM、Kimi、DeepSeek，同场修复真实GitHub问题，谁的解决率更高？\n\n本期统一采用SWE-bench Verified的mini-SWE-agent 2.0.0、单次尝试口径，比较13个官方结果，并解释三个容易被忽略的问题：模型分数与Agent工程为什么会混在一起、前几名的小分差该怎么看、能力与成本如何取舍。\n\n数据采集于2026",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "量化刑无刀",
+      "published_at": "2026-11-26T11:43:38+00:00",
+      "fetched_at": "2026-12-09T04:26:00.442682+00:00",
       "tags": [
-        "agent-harness",
-        "ai-agent",
-        "anthropic",
-        "chatgpt",
-        "claude",
         "AI写代码"
       ],
       "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "a259b60ac882",
-      "title": "skyer-now/carlos-flow",
-      "url": "https://github.com/skyer-now/carlos-flow",
-      "summary": "Carlos 工作流 — AI 编码 Agent 的机械门禁。留痕/派发/验证/裁定/审计/还原，约束写在代码里而非提示词里。单一包支持 Cindy/OpenCode/Cursor/Cline/VS Code/Claude Desktop。",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "skyer-now",
-      "published_at": "2026-11-25T12:52:03Z",
-      "fetched_at": "2026-12-08T19:56:32.093159+00:00",
-      "tags": [
-        "agent-security",
-        "ai-agent",
-        "audit",
-        "carlos",
-        "cindy",
-        "AI写代码"
-      ],
-      "is_featured": false,
-      "category": "资讯"
+      "category": "教程"
     },
     {
       "id": "e73d6c1d0d9b",
@@ -633,7 +759,7 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-11-20T08:07:30+08:00",
-      "fetched_at": "2026-12-08T19:56:07.690918+00:00",
+      "fetched_at": "2026-12-09T04:26:41.401038+00:00",
       "tags": [],
       "is_featured": false,
       "category": "教程"
@@ -647,7 +773,7 @@
       "source_icon": "📺",
       "author": "大模型分享员",
       "published_at": "2026-11-19T09:13:50+00:00",
-      "fetched_at": "2026-12-08T19:53:42.112267+00:00",
+      "fetched_at": "2026-12-09T04:26:10.468011+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -663,44 +789,12 @@
       "source_icon": "📺",
       "author": "择天AI",
       "published_at": "2026-11-18T07:47:04+00:00",
-      "fetched_at": "2026-12-08T19:53:55.863474+00:00",
+      "fetched_at": "2026-12-09T04:26:24.675881+00:00",
       "tags": [
         "自然语言编程"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "efd2c79b7cc7",
-      "title": "ByronnX/ai-coding-toolkit",
-      "url": "https://github.com/ByronnX/ai-coding-toolkit",
-      "summary": "一个自动同步的 AI 编程 Skill 工具包。 每天从多个上游仓库拉取优质编程 Skill，筛选后自动更新到本仓库。 兼容 Kimi Code CLI、OpenAI Codex CLI、Claude Code、Cursor、OpenCode、Gemini CLI 等 Agent。",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "ByronnX",
-      "published_at": "2026-11-16T14:03:19Z",
-      "fetched_at": "2026-12-08T19:56:27.409292+00:00",
-      "tags": [
-        "AI编程工具"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "57aef7e267b0",
-      "title": "BilLogic/plus-uno",
-      "url": "https://github.com/BilLogic/plus-uno",
-      "summary": "Starting Kit with initial code base and basic project rules set up for designers to kick off their vibe coding & prototyping",
-      "source": "GitHub",
-      "source_icon": "🐙",
-      "author": "BilLogic",
-      "published_at": "2026-11-16T09:40:48Z",
-      "fetched_at": "2026-12-08T19:56:24.778351+00:00",
-      "tags": [
-        "vibe coding"
-      ],
-      "is_featured": false,
-      "category": "资讯"
     },
     {
       "id": "75bceb9fd37a",
@@ -711,7 +805,7 @@
       "source_icon": "📺",
       "author": "吴恩达Agentic",
       "published_at": "2026-11-16T03:57:37+00:00",
-      "fetched_at": "2026-12-08T19:53:26.734543+00:00",
+      "fetched_at": "2026-12-09T04:25:54.212866+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -727,7 +821,7 @@
       "source_icon": "📺",
       "author": "bytezhou",
       "published_at": "2026-11-14T12:49:22+00:00",
-      "fetched_at": "2026-12-08T19:53:55.011951+00:00",
+      "fetched_at": "2026-12-09T04:26:24.255610+00:00",
       "tags": [
         "自然语言编程"
       ],
@@ -743,26 +837,54 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-11-13T08:08:29+08:00",
-      "fetched_at": "2026-12-08T19:56:07.691317+00:00",
+      "fetched_at": "2026-12-09T04:26:41.401696+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
     },
     {
-      "id": "a9ba15b9bbc3",
-      "title": "gainglintgaz/vibepromptrig-marketplace",
-      "url": "https://github.com/gainglintgaz/vibepromptrig-marketplace",
-      "summary": "VibePromptRig Claude Code plugin marketplace",
+      "id": "944c472db702",
+      "title": "tykimos/ai-whatchelin",
+      "url": "https://github.com/tykimos/ai-whatchelin",
+      "summary": "AI WhatChelin? — The Ultimate AI Tool Comparison Guide for Vibe Coders, Creators & Office Workers",
       "source": "GitHub",
       "source_icon": "🐙",
-      "author": "gainglintgaz",
-      "published_at": "2026-11-10T22:42:24Z",
-      "fetched_at": "2026-12-08T19:56:24.778371+00:00",
+      "author": "tykimos",
+      "published_at": "2026-11-12T01:44:58Z",
+      "fetched_at": "2026-12-09T04:26:56.953157+00:00",
       "tags": [
-        "ai-coding",
-        "claude-code",
-        "claude-code-plugin",
-        "developer-tools",
+        "vibe coding"
+      ],
+      "is_featured": false,
+      "category": "教程"
+    },
+    {
+      "id": "b8c76ce02104",
+      "title": "现代最强汉语编程Chinese++",
+      "url": "https://www.bilibili.com/video/av117596187858587",
+      "summary": "汉语编程界的现带最强，没有之一。\n\n别人把 if 用宏换成「如果」就敢叫汉语编程；\n我们把 Clang 的编译器拆开，让「整数」「如果」「返回」\n在词法阶段就是真正的关键字。\n\n同一份代码：g++ 直接语法错误，我们编译通过。\n7344 条中文报错，全是我们一条条写的。\n四门语言、一个魔改游戏引擎、86MB 编译器随包、29 项验收全过。\n\n易语言是史上最强汉语编程。\n我们是现代最强汉语编程。\n\n",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "LogicYolo",
+      "published_at": "2026-11-11T05:40:10+00:00",
+      "fetched_at": "2026-12-09T04:26:25.411369+00:00",
+      "tags": [
+        "自然语言编程"
+      ],
+      "is_featured": true,
+      "category": "精华"
+    },
+    {
+      "id": "26f7d93860bf",
+      "title": "chynggi/gigatoken-llama.cpp",
+      "url": "https://github.com/chynggi/gigatoken-llama.cpp",
+      "summary": "LLM inference in C/C++ with Gigatoken / This Repo is Very Vibe-Coded-Experimental",
+      "source": "GitHub",
+      "source_icon": "🐙",
+      "author": "chynggi",
+      "published_at": "2026-11-11T01:32:57Z",
+      "fetched_at": "2026-12-09T04:26:56.953180+00:00",
+      "tags": [
         "vibe coding"
       ],
       "is_featured": false,
@@ -777,7 +899,7 @@
       "source_icon": "📺",
       "author": "技术爬爬虾",
       "published_at": "2026-11-08T09:14:07+00:00",
-      "fetched_at": "2026-12-08T19:53:41.875379+00:00",
+      "fetched_at": "2026-12-09T04:26:10.703344+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -793,7 +915,7 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-11-06T07:43:55+08:00",
-      "fetched_at": "2026-12-08T19:56:07.691954+00:00",
+      "fetched_at": "2026-12-09T04:26:41.402627+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
@@ -807,7 +929,7 @@
       "source_icon": "🔶",
       "author": "motoroco",
       "published_at": "2026-11-05T22:17:15Z",
-      "fetched_at": "2026-12-08T19:53:59.647357+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835085+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -823,7 +945,7 @@
       "source_icon": "🐙",
       "author": "xujiujiu0628",
       "published_at": "2026-11-04T08:02:49Z",
-      "fetched_at": "2026-12-08T19:56:32.093169+00:00",
+      "fetched_at": "2026-12-09T04:27:01.824706+00:00",
       "tags": [
         "ai-coding",
         "ci",
@@ -844,7 +966,7 @@
       "source_icon": "📺",
       "author": "LJ大大神",
       "published_at": "2026-11-03T11:05:57+00:00",
-      "fetched_at": "2026-12-08T19:53:29.883932+00:00",
+      "fetched_at": "2026-12-09T04:25:57.215810+00:00",
       "tags": [
         "AI编程"
       ],
@@ -860,7 +982,7 @@
       "source_icon": "📰",
       "author": "阮一峰的网络日志",
       "published_at": "2026-10-30T08:13:03+08:00",
-      "fetched_at": "2026-12-08T19:56:07.692329+00:00",
+      "fetched_at": "2026-12-09T04:26:41.403223+00:00",
       "tags": [],
       "is_featured": false,
       "category": "资讯"
@@ -874,28 +996,12 @@
       "source_icon": "📺",
       "author": "程序员Web3社区",
       "published_at": "2026-10-28T10:45:00+00:00",
-      "fetched_at": "2026-12-08T19:53:48.037126+00:00",
+      "fetched_at": "2026-12-09T04:26:17.284997+00:00",
       "tags": [
         "AI编程工具"
       ],
       "is_featured": false,
       "category": "资讯"
-    },
-    {
-      "id": "96f84f8164e6",
-      "title": "如何审核 AI 写的代码？从写代码到上线，一套保证产品质量的全流程",
-      "url": "https://www.bilibili.com/video/av117502453488457",
-      "summary": "最近，Anthropic 发了一篇文章，介绍了 Claude Code 团队是怎么审核 AI 写的代码的。因为代码审核和整个发布流程是紧密关联的，所以文章其实把他们从写代码到上线的整个流程都讲了一遍。本期视频，我会结合自己的理解，带大家把这个流程从头到尾走一遍。看完之后，你不仅能了解该怎么审核 AI 写的代码，还能知道怎样搭建一套可靠的流程，保证 AI 写出来的产品的质量。\n\n本期视频的具体内容包",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "马克的技术工作坊",
-      "published_at": "2026-10-26T12:23:49+00:00",
-      "fetched_at": "2026-12-08T19:53:32.984276+00:00",
-      "tags": [
-        "AI写代码"
-      ],
-      "is_featured": true,
-      "category": "精华"
     },
     {
       "id": "7d6506e7c9c2",
@@ -906,7 +1012,7 @@
       "source_icon": "📺",
       "author": "夏曹俊",
       "published_at": "2026-10-25T10:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:56.523456+00:00",
+      "fetched_at": "2026-12-09T04:26:26.084424+00:00",
       "tags": [
         "自然语言编程"
       ],
@@ -922,7 +1028,7 @@
       "source_icon": "📺",
       "author": "AIOTVR",
       "published_at": "2026-10-23T04:16:12+00:00",
-      "fetched_at": "2026-12-08T19:53:40.125049+00:00",
+      "fetched_at": "2026-12-09T04:26:08.639712+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -938,7 +1044,7 @@
       "source_icon": "📺",
       "author": "不管这么多",
       "published_at": "2026-10-15T08:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:39.434640+00:00",
+      "fetched_at": "2026-12-09T04:26:07.885915+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -954,28 +1060,12 @@
       "source_icon": "📺",
       "author": "数据拾光屋",
       "published_at": "2026-10-02T09:25:00+00:00",
-      "fetched_at": "2026-12-08T19:53:25.093971+00:00",
+      "fetched_at": "2026-12-09T04:25:53.979265+00:00",
       "tags": [
         "vibe coding"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "cd40a4a3d488",
-      "title": "天马编辑器新手教程",
-      "url": "https://www.bilibili.com/video/av117326024282190",
-      "summary": "天马编辑器| 新手制作教程\n零基础手把手教你玩转互动影视~\n官方交流分享群：1124560892",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "网易天马",
-      "published_at": "2026-09-24T12:36:51+00:00",
-      "fetched_at": "2026-12-08T19:53:35.482772+00:00",
-      "tags": [
-        "Cursor编辑器"
-      ],
-      "is_featured": false,
-      "category": "教程"
     },
     {
       "id": "e7f3e92355d6",
@@ -986,7 +1076,7 @@
       "source_icon": "📺",
       "author": "马克的技术工作坊",
       "published_at": "2026-08-29T11:38:24+00:00",
-      "fetched_at": "2026-12-08T19:53:28.475073+00:00",
+      "fetched_at": "2026-12-09T04:25:56.742699+00:00",
       "tags": [
         "AI编程"
       ],
@@ -1002,7 +1092,7 @@
       "source_icon": "📺",
       "author": "傻傻的小杰呀",
       "published_at": "2026-08-25T14:40:32+00:00",
-      "fetched_at": "2026-12-08T19:53:49.414967+00:00",
+      "fetched_at": "2026-12-09T04:26:19.132994+00:00",
       "tags": [
         "AI编程工具"
       ],
@@ -1018,9 +1108,25 @@
       "source_icon": "📺",
       "author": "AI随风随风",
       "published_at": "2026-08-18T08:16:04+00:00",
-      "fetched_at": "2026-12-08T19:53:52.792544+00:00",
+      "fetched_at": "2026-12-09T04:26:21.452263+00:00",
       "tags": [
         "AI辅助编程"
+      ],
+      "is_featured": false,
+      "category": "资讯"
+    },
+    {
+      "id": "47fde1d450c8",
+      "title": "3分钟，教你什么是vibe coding",
+      "url": "https://www.bilibili.com/video/av117115000524101",
+      "summary": "",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "开pro",
+      "published_at": "2026-08-18T06:12:25+00:00",
+      "fetched_at": "2026-12-09T04:25:54.451370+00:00",
+      "tags": [
+        "vibe coding"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -1034,7 +1140,7 @@
       "source_icon": "📺",
       "author": "木子不写代码",
       "published_at": "2026-08-07T12:15:00+00:00",
-      "fetched_at": "2026-12-08T19:53:29.183632+00:00",
+      "fetched_at": "2026-12-09T04:25:56.981653+00:00",
       "tags": [
         "AI编程"
       ],
@@ -1050,7 +1156,7 @@
       "source_icon": "📺",
       "author": "Git源宝",
       "published_at": "2026-07-08T03:10:00+00:00",
-      "fetched_at": "2026-12-08T19:53:26.032371+00:00",
+      "fetched_at": "2026-12-09T04:25:53.499001+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -1066,7 +1172,7 @@
       "source_icon": "🔶",
       "author": "kirushik",
       "published_at": "2026-06-30T15:44:24Z",
-      "fetched_at": "2026-12-08T19:53:59.647345+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835067+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -1082,12 +1188,28 @@
       "source_icon": "📺",
       "author": "隔壁的程序员老王",
       "published_at": "2026-06-25T09:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:25.794803+00:00",
+      "fetched_at": "2026-12-09T04:25:52.730617+00:00",
       "tags": [
         "vibe coding"
       ],
       "is_featured": true,
       "category": "精华"
+    },
+    {
+      "id": "2bfa7874ed0b",
+      "title": "Cursor vs Windsurf vs Trae：三大 AI IDE 2026横评，谁是编程之王？",
+      "url": "https://www.bilibili.com/video/av116763735954506",
+      "summary": "",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "ExploreAIl",
+      "published_at": "2026-06-17T05:16:43+00:00",
+      "fetched_at": "2026-12-09T04:26:08.372123+00:00",
+      "tags": [
+        "Windsurf AI"
+      ],
+      "is_featured": false,
+      "category": "资讯"
     },
     {
       "id": "677c0bc478e2",
@@ -1098,7 +1220,7 @@
       "source_icon": "📺",
       "author": "尚硅谷",
       "published_at": "2026-06-09T02:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:25.326067+00:00",
+      "fetched_at": "2026-12-09T04:25:52.970230+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -1114,7 +1236,7 @@
       "source_icon": "📺",
       "author": "有点子is丫",
       "published_at": "2026-06-02T05:57:01+00:00",
-      "fetched_at": "2026-12-08T19:53:35.712139+00:00",
+      "fetched_at": "2026-12-09T04:26:03.278931+00:00",
       "tags": [
         "Cursor编辑器"
       ],
@@ -1130,7 +1252,7 @@
       "source_icon": "📺",
       "author": "程序员鱼皮",
       "published_at": "2026-05-15T12:35:03+00:00",
-      "fetched_at": "2026-12-08T19:53:48.268628+00:00",
+      "fetched_at": "2026-12-09T04:26:18.239073+00:00",
       "tags": [
         "AI编程工具"
       ],
@@ -1146,12 +1268,28 @@
       "source_icon": "🔶",
       "author": "e12e",
       "published_at": "2026-05-06T15:06:37Z",
-      "fetched_at": "2026-12-08T19:53:58.057226+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269902+00:00",
       "tags": [
         "vibe coding"
       ],
       "is_featured": true,
       "category": "精华"
+    },
+    {
+      "id": "a0ee7f5e3210",
+      "title": "Cursor 无法支付？手把手教你如何顺利开启Cursor Pro 模式（无废话实操）",
+      "url": "https://www.bilibili.com/video/av116509913448575",
+      "summary": "",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "黄皮皮-",
+      "published_at": "2026-05-03T09:26:20+00:00",
+      "fetched_at": "2026-12-09T04:26:03.954840+00:00",
+      "tags": [
+        "Cursor编辑器"
+      ],
+      "is_featured": false,
+      "category": "教程"
     },
     {
       "id": "0d0a4cae3936",
@@ -1162,7 +1300,7 @@
       "source_icon": "🔶",
       "author": "indrora",
       "published_at": "2026-05-02T19:57:26Z",
-      "fetched_at": "2026-12-08T19:54:00.665035+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837399+00:00",
       "tags": [
         "Copilot"
       ],
@@ -1178,7 +1316,7 @@
       "source_icon": "📺",
       "author": "小鱼游水888",
       "published_at": "2026-04-28T03:24:34+00:00",
-      "fetched_at": "2026-12-08T19:53:38.320011+00:00",
+      "fetched_at": "2026-12-09T04:26:07.011710+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1194,7 +1332,7 @@
       "source_icon": "📺",
       "author": "人工大黑",
       "published_at": "2026-04-22T09:02:25+00:00",
-      "fetched_at": "2026-12-08T19:53:41.644322+00:00",
+      "fetched_at": "2026-12-09T04:26:10.940742+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -1210,7 +1348,7 @@
       "source_icon": "📺",
       "author": "Git源宝",
       "published_at": "2026-04-21T03:15:00+00:00",
-      "fetched_at": "2026-12-08T19:53:28.248767+00:00",
+      "fetched_at": "2026-12-09T04:25:56.280087+00:00",
       "tags": [
         "AI编程"
       ],
@@ -1226,7 +1364,7 @@
       "source_icon": "📺",
       "author": "leookun",
       "published_at": "2026-04-16T17:16:48+00:00",
-      "fetched_at": "2026-12-08T19:53:35.009683+00:00",
+      "fetched_at": "2026-12-09T04:26:02.528951+00:00",
       "tags": [
         "Cursor编辑器"
       ],
@@ -1242,28 +1380,12 @@
       "source_icon": "📺",
       "author": "鹏哥C语言",
       "published_at": "2026-04-13T09:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:51.691641+00:00",
+      "fetched_at": "2026-12-09T04:26:21.690897+00:00",
       "tags": [
         "AI辅助编程"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "66413ca19101",
-      "title": "Windsurf安装教程、Windsurf使用教程、AI编程开发工具Windsurf教程、AI编程开发",
-      "url": "https://www.bilibili.com/video/av116389771743606",
-      "summary": "Windsurf安装教程、Windsurf使用教程、AI编程开发工具Windsurf教程、AI编程开发",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "杭州黄老师",
-      "published_at": "2026-04-12T04:11:47+00:00",
-      "fetched_at": "2026-12-08T19:53:39.667087+00:00",
-      "tags": [
-        "Windsurf AI"
-      ],
-      "is_featured": false,
-      "category": "教程"
     },
     {
       "id": "ce3b5a5a2d85",
@@ -1274,7 +1396,7 @@
       "source_icon": "🔶",
       "author": "gardaani",
       "published_at": "2026-04-09T03:51:41Z",
-      "fetched_at": "2026-12-08T19:53:58.580536+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775215+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1290,7 +1412,7 @@
       "source_icon": "🔶",
       "author": "drob518",
       "published_at": "2026-04-06T18:31:03Z",
-      "fetched_at": "2026-12-08T19:53:58.057233+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269914+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -1306,7 +1428,7 @@
       "source_icon": "🔶",
       "author": "StanAngeloff",
       "published_at": "2026-04-06T13:50:35Z",
-      "fetched_at": "2026-12-08T19:53:59.647363+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835094+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -1322,28 +1444,12 @@
       "source_icon": "📺",
       "author": "星小脉",
       "published_at": "2026-04-05T11:00:20+00:00",
-      "fetched_at": "2026-12-08T19:53:45.766923+00:00",
+      "fetched_at": "2026-12-09T04:26:14.398339+00:00",
       "tags": [
         "Copilot编程"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "fb328f559743",
-      "title": "Claude Code 接入微信、一行命令把Claude Code装进微信、保姆级教程、微信支持Claude Code（cc-connect）远程开发",
-      "url": "https://www.bilibili.com/video/av116350093694897",
-      "summary": "【别再看电脑了！】一行命令，让Claude Code实现远程调用🔥\n还在守着电脑终端敲Prompt？太Low了！今天手把手教你用 cc-connect 把Claude Code接入即时通讯工具，实现远程开发。\n👉 本期视频你将学到：\n1️⃣ 一行命令极速部署，无需复杂后端\n2️⃣ 手机端直接操控：发语音、发文字，AI帮你写代码、修Bug\n3️⃣ 远程开发实战：躺在沙发上用手机调优项目\n从此手机就是",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "下班学AI",
-      "published_at": "2026-04-05T04:02:16+00:00",
-      "fetched_at": "2026-12-08T19:53:43.044289+00:00",
-      "tags": [
-        "Claude Code"
-      ],
-      "is_featured": false,
-      "category": "教程"
     },
     {
       "id": "a87f258541cb",
@@ -1354,7 +1460,7 @@
       "source_icon": "🔶",
       "author": "alex000kim",
       "published_at": "2026-03-31T13:04:30Z",
-      "fetched_at": "2026-12-08T19:53:59.647360+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835090+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -1370,7 +1476,7 @@
       "source_icon": "🔶",
       "author": "treexs",
       "published_at": "2026-03-31T09:00:40Z",
-      "fetched_at": "2026-12-08T19:53:59.647354+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835080+00:00",
       "tags": [
         "Claude Code"
       ],
@@ -1386,7 +1492,7 @@
       "source_icon": "🔶",
       "author": "pavo-etc",
       "published_at": "2026-03-30T04:04:31Z",
-      "fetched_at": "2026-12-08T19:54:00.665032+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837394+00:00",
       "tags": [
         "Copilot"
       ],
@@ -1402,7 +1508,7 @@
       "source_icon": "🔶",
       "author": "fi-le",
       "published_at": "2026-03-03T18:02:04Z",
-      "fetched_at": "2026-12-08T19:53:58.580510+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775181+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1418,25 +1524,9 @@
       "source_icon": "🔶",
       "author": "robtherobber",
       "published_at": "2026-03-02T10:23:06Z",
-      "fetched_at": "2026-12-08T19:54:00.665042+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837409+00:00",
       "tags": [
         "Copilot"
-      ],
-      "is_featured": true,
-      "category": "精华"
-    },
-    {
-      "id": "1383b97472f0",
-      "title": "AI编程太猛了！40分钟生成扫码点餐小程序+后台系统, 零基础也能做",
-      "url": "https://www.bilibili.com/video/av116067196214571",
-      "summary": "如果这个视频对你有帮助，记得【一键三连】，支持一下老韩\n【视频配套工具包+学习资料，&quot;评论区置顶&quot; 免费领取】",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "韩顺平",
-      "published_at": "2026-02-14T04:59:46+00:00",
-      "fetched_at": "2026-12-08T19:53:53.259540+00:00",
-      "tags": [
-        "AI辅助编程"
       ],
       "is_featured": true,
       "category": "精华"
@@ -1450,7 +1540,7 @@
       "source_icon": "🔶",
       "author": "arjunbanker",
       "published_at": "2026-02-13T19:22:18Z",
-      "fetched_at": "2026-12-08T19:53:58.057239+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269923+00:00",
       "tags": [
         "vibe coding"
       ],
@@ -1466,7 +1556,7 @@
       "source_icon": "🔶",
       "author": "iamkrystian17",
       "published_at": "2026-02-03T08:45:57Z",
-      "fetched_at": "2026-12-08T19:53:58.580526+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775201+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1482,25 +1572,9 @@
       "source_icon": "🔶",
       "author": "mobitar",
       "published_at": "2026-01-26T13:36:22Z",
-      "fetched_at": "2026-12-08T19:53:58.057218+00:00",
+      "fetched_at": "2026-12-09T04:26:27.269892+00:00",
       "tags": [
         "vibe coding"
-      ],
-      "is_featured": true,
-      "category": "精华"
-    },
-    {
-      "id": "e657cccc7d1c",
-      "title": "Claude Code 从 0 到 1 全攻略：MCP / SubAgent / Agent Skill / Hook / 图片 / 上下文处理/ 后台任务",
-      "url": "https://www.bilibili.com/video/av115954889596221",
-      "summary": "时间戳如下，方便大家跳转观看：\n \n第一部分：环境搭建与基础交互\n- 01:09 安装 Claude Code\n- 01:43 登录与授权\n- 02:55 第一个实战问题\n- 03:12 三种模式详解 (默认/自动/规划)\n \n第二部分：复杂任务处理与终端控制\n- 06:00 执行终端命令 (Bash)\n- 06:49 使用规划模式 (Plan Mode)\n- 11:06 跳过所有权限检测 (da",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "马克的技术工作坊",
-      "published_at": "2026-01-25T08:55:20+00:00",
-      "fetched_at": "2026-12-08T19:53:43.279562+00:00",
-      "tags": [
-        "Claude Code"
       ],
       "is_featured": true,
       "category": "精华"
@@ -1514,7 +1588,7 @@
       "source_icon": "📺",
       "author": "韩顺平",
       "published_at": "2025-12-23T11:55:45+00:00",
-      "fetched_at": "2026-12-08T19:53:29.654815+00:00",
+      "fetched_at": "2026-12-09T04:25:57.446013+00:00",
       "tags": [
         "AI编程"
       ],
@@ -1530,12 +1604,28 @@
       "source_icon": "📺",
       "author": "杰森的效率工坊",
       "published_at": "2025-12-14T08:31:19+00:00",
-      "fetched_at": "2026-12-08T19:53:45.536674+00:00",
+      "fetched_at": "2026-12-09T04:26:13.707553+00:00",
       "tags": [
         "Copilot编程"
       ],
       "is_featured": false,
       "category": "教程"
+    },
+    {
+      "id": "bbe91737600a",
+      "title": "十大技巧，助你快乐玩耍Google AI编程工具Antigravity",
+      "url": "https://www.bilibili.com/video/av115664526246287",
+      "summary": "0:00    中文化\n02:26  国内如何免费使用【国外不用操作】\n02:50  AgentManager：你的 AI 开发团队\n04:15  Plan、Fast 合理规划，提高效率\n05:35  Playground ：你的创意中心\n08:40 Browser Agent：自动化测试专员\n11:45 Artifacts： AI 给你的交付产物\n13:05 Knowledge：你的记忆中心\n1",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "AI随风随风",
+      "published_at": "2025-12-05T08:00:00+00:00",
+      "fetched_at": "2026-12-09T04:26:18.892304+00:00",
+      "tags": [
+        "AI编程工具"
+      ],
+      "is_featured": true,
+      "category": "精华"
     },
     {
       "id": "50edc84374cd",
@@ -1546,7 +1636,7 @@
       "source_icon": "📺",
       "author": "阿凡工控分享",
       "published_at": "2025-11-15T14:34:08+00:00",
-      "fetched_at": "2026-12-08T19:53:45.084460+00:00",
+      "fetched_at": "2026-12-09T04:26:14.871132+00:00",
       "tags": [
         "Copilot编程"
       ],
@@ -1562,7 +1652,7 @@
       "source_icon": "📺",
       "author": "AI随风随风",
       "published_at": "2025-08-22T00:41:16+00:00",
-      "fetched_at": "2026-12-08T19:53:38.733356+00:00",
+      "fetched_at": "2026-12-09T04:26:07.650257+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1578,7 +1668,7 @@
       "source_icon": "📺",
       "author": "Mastercam昊威科技",
       "published_at": "2025-08-21T00:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:45.996274+00:00",
+      "fetched_at": "2026-12-09T04:26:14.632974+00:00",
       "tags": [
         "Copilot编程"
       ],
@@ -1594,7 +1684,7 @@
       "source_icon": "🔶",
       "author": "walterbell",
       "published_at": "2025-07-21T16:55:53Z",
-      "fetched_at": "2026-12-08T19:53:58.580520+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775192+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1610,7 +1700,7 @@
       "source_icon": "🔶",
       "author": "agtestdvn",
       "published_at": "2025-07-17T18:55:14Z",
-      "fetched_at": "2026-12-08T19:54:00.118228+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321865+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1626,7 +1716,7 @@
       "source_icon": "🔶",
       "author": "agtestdvn",
       "published_at": "2025-07-16T21:42:53Z",
-      "fetched_at": "2026-12-08T19:54:00.118219+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321849+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1642,25 +1732,9 @@
       "source_icon": "🔶",
       "author": "manc_lad",
       "published_at": "2025-07-16T16:32:27Z",
-      "fetched_at": "2026-12-08T19:54:00.118201+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321826+00:00",
       "tags": [
         "Windsurf AI"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "292df6b35be2",
-      "title": "Cursor用不了？三款AI编程工具完美代替Cursor",
-      "url": "https://www.bilibili.com/video/av114863061864380",
-      "summary": "Cursor用不了？三款AI编程工具完美代替Cursor\naugmentCode\nTrae\nKiro",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "AI随风随风",
-      "published_at": "2025-07-16T13:10:54+00:00",
-      "fetched_at": "2026-12-08T19:53:49.661302+00:00",
-      "tags": [
-        "AI编程工具"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -1674,7 +1748,7 @@
       "source_icon": "🔶",
       "author": "mychaelangelo",
       "published_at": "2025-07-14T18:13:50Z",
-      "fetched_at": "2026-12-08T19:54:00.118224+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321857+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1690,7 +1764,7 @@
       "source_icon": "🔶",
       "author": "gk1",
       "published_at": "2025-07-10T23:38:11Z",
-      "fetched_at": "2026-12-08T19:53:58.580507+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775176+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1706,7 +1780,7 @@
       "source_icon": "📺",
       "author": "AI随风随风",
       "published_at": "2025-07-09T09:35:12+00:00",
-      "fetched_at": "2026-12-08T19:53:49.182669+00:00",
+      "fetched_at": "2026-12-09T04:26:17.536071+00:00",
       "tags": [
         "AI编程工具"
       ],
@@ -1722,7 +1796,7 @@
       "source_icon": "🔶",
       "author": "nomdep",
       "published_at": "2025-06-17T00:33:45Z",
-      "fetched_at": "2026-12-08T19:53:58.580501+00:00",
+      "fetched_at": "2026-12-09T04:26:27.775168+00:00",
       "tags": [
         "AI coding tool"
       ],
@@ -1738,25 +1812,9 @@
       "source_icon": "📺",
       "author": "薛定猫AI",
       "published_at": "2025-06-07T16:37:28+00:00",
-      "fetched_at": "2026-12-08T19:53:36.813648+00:00",
+      "fetched_at": "2026-12-09T04:26:04.777326+00:00",
       "tags": [
         "Cursor编辑器"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "bb2cadc6eddd",
-      "title": "不会编程的情况下，教你使用腾讯元宝（AI）写代码让CAD“自动绘图”",
-      "url": "https://www.bilibili.com/video/av114353185493620",
-      "summary": "工作路劲：1.对AI讲清楚需求，2.复制代码到CAD，3.让CAD生成\n目前只能画一些简单的图，复杂的图一方面是对AI讲“需求”困难，另一方面是代码可能会出错，需要反复调试，可能更花费时间。",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "大梦空间_",
-      "published_at": "2025-04-17T12:03:54+00:00",
-      "fetched_at": "2026-12-08T19:53:32.523135+00:00",
-      "tags": [
-        "AI写代码"
       ],
       "is_featured": false,
       "category": "资讯"
@@ -1770,7 +1828,7 @@
       "source_icon": "🔶",
       "author": "scaredpelican",
       "published_at": "2025-04-14T16:24:28Z",
-      "fetched_at": "2026-12-08T19:53:59.133518+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293489+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -1786,7 +1844,7 @@
       "source_icon": "🔶",
       "author": "roseway4",
       "published_at": "2025-03-28T14:44:59Z",
-      "fetched_at": "2026-12-08T19:53:59.133538+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293514+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -1802,7 +1860,7 @@
       "source_icon": "🔶",
       "author": "bchelli",
       "published_at": "2025-03-17T06:27:22Z",
-      "fetched_at": "2026-12-08T19:53:59.133528+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293503+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -1818,7 +1876,7 @@
       "source_icon": "🔶",
       "author": "Jimmc414",
       "published_at": "2025-02-25T17:26:36Z",
-      "fetched_at": "2026-12-08T19:54:00.118232+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321874+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1834,28 +1892,12 @@
       "source_icon": "🔶",
       "author": "bakugo",
       "published_at": "2025-02-24T18:28:59Z",
-      "fetched_at": "2026-12-08T19:53:59.647351+00:00",
+      "fetched_at": "2026-12-09T04:26:28.835075+00:00",
       "tags": [
         "Claude Code"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "9583e7ba4c06",
-      "title": "Zed 编辑器：GitHub Copilot 集成，代码编辑更智能",
-      "url": "https://www.bilibili.com/video/av114046464558780",
-      "summary": "大家好！今天，我想和大家分享 Zed 编辑器最近的一些新功能！其中最让人期待的就是他们自己开发的开源模型——Zeta。它能与 GitHub Copilot Chat 协同工作，并提供下一步代码编辑建议功能。这个功能操作简单、速度极快，可以帮助开发者大幅提升效率，让我在使用以后彻底抛弃了 Cursor ！今天，就让我们一起深入了解 Zed 的最新升级， 看看它是不是真的能成为你的下一代 AI 编码利",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "小林爱读书-AI",
-      "published_at": "2025-02-22T10:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:46.473938+00:00",
-      "tags": [
-        "Copilot编程"
-      ],
-      "is_featured": false,
-      "category": "资讯"
     },
     {
       "id": "4d8e8497fbe7",
@@ -1866,7 +1908,7 @@
       "source_icon": "🔶",
       "author": "iyn",
       "published_at": "2025-02-21T20:07:29Z",
-      "fetched_at": "2026-12-08T19:53:59.133549+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293532+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -1882,12 +1924,28 @@
       "source_icon": "📺",
       "author": "程序员小台",
       "published_at": "2025-02-21T14:06:07+00:00",
-      "fetched_at": "2026-12-08T19:53:44.832696+00:00",
+      "fetched_at": "2026-12-09T04:26:13.470678+00:00",
       "tags": [
         "Copilot编程"
       ],
       "is_featured": false,
       "category": "资讯"
+    },
+    {
+      "id": "753915f6b10f",
+      "title": "速通Comfyui新手村-Comfyui-Copilot初体验",
+      "url": "https://www.bilibili.com/video/av114037404733597",
+      "summary": "项目页面：https://github.com/AIDC-AI/ComfyUI-Copilot?tab=readme-ov-file\n个人感受，老手不是很有必要安装，但是对新手可以有效的快速提升对Comfyui的认知，为速通新手村保驾护航\n问题1：新玩具不认识\n问题2：卡，卡的一批\n问题3：网络时不时抽风",
+      "source": "哔哩哔哩",
+      "source_icon": "📺",
+      "author": "AIwood爱屋研究室",
+      "published_at": "2025-02-20T17:40:37+00:00",
+      "fetched_at": "2026-12-09T04:26:15.695827+00:00",
+      "tags": [
+        "Copilot编程"
+      ],
+      "is_featured": false,
+      "category": "教程"
     },
     {
       "id": "ee4ffc3b6cf5",
@@ -1898,28 +1956,12 @@
       "source_icon": "📺",
       "author": "技术爬爬虾",
       "published_at": "2025-02-18T13:13:51+00:00",
-      "fetched_at": "2026-12-08T19:53:33.218009+00:00",
+      "fetched_at": "2026-12-09T04:26:20.976674+00:00",
       "tags": [
-        "AI写代码"
+        "AI辅助编程"
       ],
       "is_featured": true,
       "category": "精华"
-    },
-    {
-      "id": "7c88cf1cf447",
-      "title": "Copilot魔法学院教程第三期：Copilot在Powerpoint中的应用教学及演示",
-      "url": "https://www.bilibili.com/video/av113999991540649",
-      "summary": "Copilot魔法学院教程第三期：Copilot在Powerpoint中的应用教学及演示",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "微软科技",
-      "published_at": "2025-02-14T10:00:00+00:00",
-      "fetched_at": "2026-12-08T19:53:46.237273+00:00",
-      "tags": [
-        "Copilot编程"
-      ],
-      "is_featured": false,
-      "category": "教程"
     },
     {
       "id": "2f9835707a97",
@@ -1930,23 +1972,7 @@
       "source_icon": "📺",
       "author": "Next蔡蔡",
       "published_at": "2025-01-25T09:40:12+00:00",
-      "fetched_at": "2026-12-08T19:53:36.187139+00:00",
-      "tags": [
-        "Cursor编辑器"
-      ],
-      "is_featured": false,
-      "category": "资讯"
-    },
-    {
-      "id": "0a1e9ea280e5",
-      "title": "[课程4] 用Cursor开发数据库真的很简单 | Agent应用 | 用Codebase解决跨文件错误",
-      "url": "https://www.bilibili.com/video/av113742109021318",
-      "summary": "***这是全网最完整的分享如何在不懂编程的情况下，利用结构化思维，用Cursor开发商业app的系列课程。\n《懒人记单词》是基于艾宾浩斯遗忘曲线设计的记单词神器，它可以对每一个单词进行人性化的解读，并在每一个遗忘周期到来时及时提醒，并通过单词释义选择，拼写和造句进行全方位的巩固，同时AI还能对你的句子进行多维度的评估，确保你对每一个单词不仅会认，而且会用。\n\n***你将在本视频中学到：\n1.数据库",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "Zhu的AI日记",
-      "published_at": "2024-12-31T12:30:00+00:00",
-      "fetched_at": "2026-12-08T19:53:35.949687+00:00",
+      "fetched_at": "2026-12-09T04:26:03.702619+00:00",
       "tags": [
         "Cursor编辑器"
       ],
@@ -1962,7 +1988,7 @@
       "source_icon": "🔶",
       "author": "marvin-hansen",
       "published_at": "2024-12-22T09:21:12Z",
-      "fetched_at": "2026-12-08T19:54:00.118214+00:00",
+      "fetched_at": "2026-12-09T04:26:29.321840+00:00",
       "tags": [
         "Windsurf AI"
       ],
@@ -1978,28 +2004,12 @@
       "source_icon": "📺",
       "author": "花叔v",
       "published_at": "2024-12-11T23:05:00+00:00",
-      "fetched_at": "2026-12-08T19:53:39.204915+00:00",
+      "fetched_at": "2026-12-09T04:26:08.136734+00:00",
       "tags": [
         "Windsurf AI"
       ],
       "is_featured": false,
       "category": "资讯"
-    },
-    {
-      "id": "114dba5417bc",
-      "title": "Windsurf Editor by Codeium 实战分享-（精讲版+完整版）-11月29日【Go 夜读  AI 探索者】",
-      "url": "https://www.bilibili.com/video/av113585829190102",
-      "summary": "本视频来自「Go 夜读 AI 探索者」每周五晚上 21 点 VIP 微信群友的分享。\n\n视频内容：\nWindsurf Editor by Codeium 实战分享\n\n注：如果你也想跟大家探讨 AI 相关的所有话题，可以私信我，只要你能保证每周互动，均可免费参加。",
-      "source": "哔哩哔哩",
-      "source_icon": "📺",
-      "author": "Go夜读",
-      "published_at": "2024-12-03T03:55:00+00:00",
-      "fetched_at": "2026-12-08T19:53:39.900024+00:00",
-      "tags": [
-        "Windsurf AI"
-      ],
-      "is_featured": false,
-      "category": "教程"
     },
     {
       "id": "a05a3cfa52a6",
@@ -2010,7 +2020,7 @@
       "source_icon": "🔶",
       "author": "vitaly-pavlenko",
       "published_at": "2024-10-03T20:42:45Z",
-      "fetched_at": "2026-12-08T19:53:59.133544+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293523+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -2026,7 +2036,7 @@
       "source_icon": "🔶",
       "author": "simonpure",
       "published_at": "2024-08-26T03:44:48Z",
-      "fetched_at": "2026-12-08T19:53:59.133524+00:00",
+      "fetched_at": "2026-12-09T04:26:28.293497+00:00",
       "tags": [
         "cursor IDE"
       ],
@@ -2042,7 +2052,7 @@
       "source_icon": "🔶",
       "author": "bencollier49",
       "published_at": "2021-07-02T11:52:19Z",
-      "fetched_at": "2026-12-08T19:54:00.665038+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837404+00:00",
       "tags": [
         "Copilot"
       ],
@@ -2058,7 +2068,7 @@
       "source_icon": "🔶",
       "author": "todsacerdoti",
       "published_at": "2021-06-29T14:29:39Z",
-      "fetched_at": "2026-12-08T19:54:00.665026+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837386+00:00",
       "tags": [
         "Copilot"
       ],
@@ -2074,7 +2084,7 @@
       "source_icon": "📺",
       "author": "狼的微笑311",
       "published_at": "2020-08-15T08:31:17+00:00",
-      "fetched_at": "2026-12-08T19:53:34.774838+00:00",
+      "fetched_at": "2026-12-09T04:26:02.807948+00:00",
       "tags": [
         "Cursor编辑器"
       ],
@@ -2090,7 +2100,7 @@
       "source_icon": "📺",
       "author": "大龙编程",
       "published_at": "2019-11-27T10:20:37+00:00",
-      "fetched_at": "2026-12-08T19:53:55.443487+00:00",
+      "fetched_at": "2026-12-09T04:26:25.173431+00:00",
       "tags": [
         "自然语言编程"
       ],
@@ -2106,7 +2116,7 @@
       "source_icon": "🔶",
       "author": "wodow",
       "published_at": "2016-04-14T14:44:57Z",
-      "fetched_at": "2026-12-08T19:54:00.665044+00:00",
+      "fetched_at": "2026-12-09T04:26:29.837414+00:00",
       "tags": [
         "Copilot"
       ],
